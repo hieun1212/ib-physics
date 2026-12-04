@@ -1,0 +1,62 @@
+### Ví dụ minh hoạ {.unnumbered}
+**Ví dụ 1**. Tác dụng một lực có độ lớn 4 N lên vật có khối lượng 500 g đang đứng yên trên mặt bàn nằm ngang. Bỏ qua ma sát và lực cản. Gia tốc của vật bằng bao nhiêu?
+
+**Ví dụ 2**. Một vật có khối lượng M có thể chuyển động không ma sát trên mặt phẳng nằm ngang, lần lượt tác dụng lực có độ lớn $F_1$ và $F_2$ lên vật M thì vật thu được gia tốc có độ lớn tương xứng là $x$ và $y$. Biết $F_1 = 5F_2$ và hai gia tốc có độ lớn chênh lệnh nhau 8 m/s^2^. Tìm $x$ và $y$.
+
+**Ví dụ 3**. Một xe ô tô có khối lượng 1,2 tấn đang chuyển động với vận tốc 15 m/s thì tài xế nhìn thấy đèn tín hiệu giao thông chuyển thành màu đỏ ở phía trước. Để giảm tốc độ và dựng lại sau 5 giây thì lực hãm phanh ô tô phải là bao nhiêu?
+
+**Ví dụ 4**. Một vật có khối lượng 10 kg bắt đầu chuyển động nhanh dần đều trên đường thẳng nằm ngang và sau khi đi được 1 m thì đạt tốc độ 0,5 m/s. Tính lực tác dụng vào vật? Bỏ qua lực cản.
+
+**Ví dụ 5**. Lực $F_1$ tác dụng lên vật trong khoảng thời gian 0,8 giây làm vật tốc của vật tăng từ 0,4 m/s đến 0,8 m/s. Lực $F_2$ tác dụng lên vật trong khoảng thời gian 2 giây làm vận tốc của vật thay đổi từ 0,8 m/s đến 1 m/s.\
+a. Tính tỷ số $\frac{F_2}{F_1}$.\
+b. Nếu $F_2$ tác dụng lên vật trong khoảng thời gian 1,1 giây thì vận tốc của vật thay đổi như thế nào?
+
+**Ví dụ 6**. Một xe lăn khối lượng m = 50 kg, dước tác dụng của một lực kéo chuyển động không vận tốc đầu từ đầu đến cuối phòng mất 10 giây. Khi chất lên xe một kiện hàng, xe phải chuyển động mất 20 giây. Bỏ qua ma sát. Tìm khối lượng kiện hàng.
+
+**Ví dụ 7**. Quả bóng A chuyển động với vận tốc 1 m/s đến đập vào quả bóng B đang đứng yên. Sau va chạm, quả bóng A dội ngược lại với vận tốc 0,1 m/s, còn bóng B chạy với vận tốc 0,55 m/s. Biết $m_B = 200$ g, tính $m_A$.
+
+**Ví dụ 8**. Một vật chịu tác động của lực F ngược chiều với hướng chuyển động thẳng của vật trong thời gian 6 giây, tốc độ giảm từ 8 m/s xuống còn 5 m/s. Trong 10 giây kế tiếp lực tác dụng tăng gấp đôi về độ lớn còn hướng không đổi. Tính tốc độ của vật ở thời điểm cuối.
+
+**ví dụ 9**. Đo những quãng đường đi được của một vật chuyển động thẳng trong các khoảng thời gian liên tiếp bằng nhau và bằng 1,5 giây, người ta thấy quãng đường sau dài hơn quãng đường trước 90 cm. Tính lực tác dụng lên vật, biết khối lượng của vật là m = 250 g.
+
+### Bài tập tự luyện {.unnumbered}
+
+**Bài 1-8/** Lực F truyền cho vật khối lượng $m_1$ gia tốc 2 m/s², truyền cho vật khối lượng $m_2$ gia tốc 6 m/s². Hỏi lực F sẽ truyền cho vật khối lượng $m = m_1 + m_2$ gia tốc bao nhiêu?
+
+**Bài 2-8/** Một ô tô có khối lượng $m = 1$ tấn, sau khi khởi hành được 20 s trên đường thẳng thì đạt tốc độ 54 km/h. Bỏ qua ma sát.\
+a. Tính lực kéo của ô tô.\
+b. Nếu tăng lực kéo lên 1,5 lần thì sau khi khởi hành 20 s ô tô có tốc độ là bao nhiêu?
+
+**Bài 3-8/** Một ô tô khối lượng 1 tấn đang chuyển động với vận tốc 72 km/h thì hãm phanh, đi thêm được 50 m rồi dừng lại. Tính lực hãm.
+
+**Bài 4-8/** Một xe tải khối lượng 2 tấn đang chạy thì hãm phanh, đi thêm thời gian 3 s với quãng đường 15 m thì dừng lại. Xác định vận tốc xe khi hãm phanh và tính lực hãm.
+
+**Bài 5-8/** Một vật có khối lượng 20 kg, bắt đầu chuyển động dưới tác dụng của một lực kéo không đổi, đi được quãng đường $s$ trong khoảng thời gian 10 s. Đặt thêm lên nó một vật khác có khối lượng 10 kg. Để thực hiện được quãng đường 2 s và cũng với lực kéo nói trên, thời gian chuyển động phải bằng bao nhiêu?
+
+**Bài 6-8/** Một vật có khối lượng $m$ chuyển động trên đoạn đường MN chịu tác dụng của lực F và tăng vận tốc từ 0 đến 20 m/s trong thời gian $t$. Trên đoạn đường NQ tiếp theo vật chịu tác dụng của lực N và tăng vận tốc đến 30 m/s cũng trong thời gian $t$.\
+a. Tính tỉ số $\frac{F}{N}$.\
+b. Vật chuyển động trên đoạn đường QP trong thời gian $3t$ vẫn dưới tác dụng của lực N. Tìm vận tốc của vật tại P.
+
+**Bài 7-8/** Biết lực phát động của động cơ xe luôn không đổi.Khi xe chở hàng nặng 2 tấn thì sau khi khởi hành 10 s đi được 50 m.Khi xe không chở hàng thì sau khi khởi hành 10 s đi được 100 m.Tính khối lượng của xe.
+
+**Bài 8-8/** Xe lăn có khối lượng 10 kg, khi đẩy bằng lực $F = 20$ N nằm ngang thì xe chuyển động thẳng đều. Khi chất lên xe một kiện hàng, phải tác dụng lực của $F' = 60$ N nằm ngang để xe chuyển động thẳng đều. Biết lực ma sát của mặt sàn tỉ lệ với khối lượng xe. Tìm khối lượng kiện hàng.
+
+**Bài 9-8/** Vật chịu tác dụng của lực trong khoảng thời gian 0,6 s làm vận tốc của nó thay đổi từ 8 cm/s đến 5 cm/s. Tiếp đó tăng độ lớn lực lên gấp đôi trong khoảng thời gian 2,2 s nhưng vẫn giữ nguyên hướng của lực. Xác định vận tốc vật vào thời điểm cuối.
+
+**Bài 10-8/** Có hai vật: vật $m_1$ ban đầu đứng yên còn vật $m_2$ chuyển động thẳng đều với vận tốc $v_0$. Hỏi có thể đặt vào hai vật hai lực như nhau (cùng độ lớn và cùng hướng) trong một thời gian như nhau, để chúng có cùng một vận tốc tại cùng một thời điểm sau đó hay không?
+
+**Bài 11-8/** Đo quãng đường một vật chuyển động thẳng đi được trong khoảng thời gian 1,5 s liên tiếp, người ta thấy quãng đường sau dài hơn quãng đường trước 90 cm. Tính lực tác dụng lên vật, biết $m = 150$ g.
+
+**Bài 12-8/** Từ A, xe I chuyển động thẳng nhanh dần đều với vận tốc đầu 5 m/s đuổi theo xe II khởi hành cùng lúc tại B cách $A = 30$ m. Xe II chuyển động thẳng nhanh dần đều không vận tốc đầu cùng hướng xe I. Biết khoảng cách ngắn nhất giữa hai xe là 5 m. Bỏ qua ma sát, biết $m_1 = m_2 = 1$ tấn và $a_2 = 2a_1$. Tính lực kéo động cơ mỗi xe.
+
+**Bài 13-8/** Hai chiếc xe lăn đặt nằm ngang, đầu xe A có gắn một lò xo nhỏ, nhẹ. Đặt hai xe sát nhau để lò xo bị nén lại rồi buông tay. Sau đó hai xe chuyển động, đi được các quãng đường $S_1 = 1$ m, $S_2 = 2$ m trong cùng thời gian $t$, bỏ qua ma sát. Tìm tỉ số khối lượng của hai xe.
+
+**Bài 14-8/** Hai quả bóng áp sát vào nhau trên mặt phẳng ngang. Khi buông tay, hai quả bóng lăn được những quãng đường 9 m và 4 m rồi dừng lại. Biết sau khi rời nhau, hai quả bóng chuyển động chậm dần đều với cùng gia tốc. Tìm tỉ số khối lượng hai quả bóng.
+
+**Bài 15-8/** Quả bóng khối lượng 200 g bay với tốc độ 72 km/h đến đập vào tường và bật lại với độ lớn tốc độ không đổi (hình vẽ). Biết va chạm của bóng với tường tuân theo định luật phản xạ của gương phẳng (góc phản xạ bằng góc tới) và bóng đến đập vào tường với góc tới 30°, thời gian va chạm là 0,05 s. Tính lực do tường tác dụng lên bóng.
+
+**Bài 16-8/** Hai hòn bi có khối lượng bằng nhau đặt trên bàn nhẵn. Hòn bi 1 chuyển động với vận tốc $v_0$ đến đập vào hòn bi 2 đang đứng yên. Sau va chạm chúng chuyển động theo hai hướng vuông góc nhau với vận tốc $v_1 = 4$ m/s và $v_2 = 3$ m/s. Tính $v_0$ và góc lệch của hòn bi 1.
+
+**Bài 17-8/** Một xe A khối lượng $m_A$ đang chuyển động với tốc độ 3,6 km/h đến đụng vào xe B đang đứng yên. Sau va chạm xe A dội lại với tốc độ 0,1 m/s còn xe B chạy tới với tốc độ 0,55 m/s. Cho $m_B = 200$ g và hai xe cùng nằm trên đường thẳng. Tìm $m_A$.
+
+**Bài 18-8/** Một quả cầu khối lượng 2 kg đang bay với tốc độ 4 m/s đến đập vào quả cầu II đang đứng yên trên cùng một đường thẳng. Sau va chạm, quả cầu I có tốc độ 1 m/s và quả cầu II có tốc độ 1,5 m/s. Tính khối lượng quả cầu II.

@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3&nbsp; Động lực học chất điểm – Vật lý</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./motion.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./forces.html"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Động lực học chất điểm</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Vật lý</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./measure.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Đo lường và Sai số</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./motion.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Động học</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./forces.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Động lực học chất điểm</span></span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#lực" id="toc-lực" class="nav-link active" data-scroll-target="#lực"><span class="header-section-number">3.1</span> Lực</a>
+  <ul>
+  <li><a href="#ví-dụ-minh-hoạ" id="toc-ví-dụ-minh-hoạ" class="nav-link" data-scroll-target="#ví-dụ-minh-hoạ">Ví dụ minh hoạ</a></li>
+  <li><a href="#bài-tập-tự-luyện" id="toc-bài-tập-tự-luyện" class="nav-link" data-scroll-target="#bài-tập-tự-luyện">Bài tập tự luyện</a></li>
+  </ul></li>
+  <li><a href="#các-loại-lực" id="toc-các-loại-lực" class="nav-link" data-scroll-target="#các-loại-lực"><span class="header-section-number">3.2</span> Các loại lực</a></li>
+  <li><a href="#định-luật-newton" id="toc-định-luật-newton" class="nav-link" data-scroll-target="#định-luật-newton"><span class="header-section-number">3.3</span> Định luật Newton</a>
+  <ul>
+  <li><a href="#ví-dụ-minh-hoạ-1" id="toc-ví-dụ-minh-hoạ-1" class="nav-link" data-scroll-target="#ví-dụ-minh-hoạ-1">Ví dụ minh hoạ</a></li>
+  <li><a href="#bài-tập-tự-luyện-1" id="toc-bài-tập-tự-luyện-1" class="nav-link" data-scroll-target="#bài-tập-tự-luyện-1">Bài tập tự luyện</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Động lực học chất điểm</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="lực" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="lực"><span class="header-section-number">3.1</span> Lực</h2>
+<p>Lực là một đại lượng vector đặc trưng cho tác dụng của vật này lên vật khác. Đơn vị của lực là Newton (N).</p>
+<p><strong>Biểu diễn lực</strong>: Lực được biểu diễn bằng một vector có:</p>
+<ul>
+<li>Gốc: là điểm đặt của lực</li>
+<li>Phương và chiều: là phương và chiều của lực</li>
+<li>Độ dài: biểu thị độ lớn của lực.</li>
+</ul>
+<p><strong>Tổng hợp lực</strong> là thay thế nhiều lực tác dụng đồng thời vào một vật bằng một lực có tác dụng giống hết như toàn bộ những lực ấy. <span class="math display">\[
+  \vec{F} = \vec{F}_1 + \vec{F}_2 + \cdots + \vec{F}_n
+\]</span> Lực thay thế này được gọi là <em>hợp lực</em>. Các lực được thay thế gọi là các <em>lực thành phần</em>.</p>
+<p>Đối với trường hợp hai lực đồng quy, tổng hợp lực của chúng được biểu diễn bằng đường chéo của hình bình hành mà hai cạnh là những vector biểu diễn hai lực thành phần <span class="math display">\[
+  \vec{F} = \vec{F}_1 + \vec{F}_2
+\]</span> Ta luôn có <span class="math inline">\(\vert F_1 - F_2 \vert \leq F \leq F_1 + F_2\)</span>.</p>
+<ul>
+<li><span class="math inline">\(F = \vert F_1 - F_2 \vert\)</span> khi hai lực <span class="math inline">\(F_1\)</span> và <span class="math inline">\(F_2\)</span> ngược chiều.</li>
+<li><span class="math inline">\(F = F_1 + F_2\)</span> khi hai lực <span class="math inline">\(F_1\)</span> và <span class="math inline">\(F_2\)</span> cùng chiều.</li>
+</ul>
+<p><strong>Phân tích lực</strong> là thay thế một lực ban đầu bằng hai hay nhiều lực tác dụng đồng thời và gây hiệu quả giống hệt nhu lực ấy.</p>
+<p><img src="images/decompose_force.svg" class="img-fluid" style="width:50.0%"></p>
+<!-- Bài tập -->
+<section id="ví-dụ-minh-hoạ" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ví-dụ-minh-hoạ">Ví dụ minh hoạ</h3>
+<p><strong>Ví dụ 1</strong>. Cho ba lực đồng quy, cùng nằm trong một mặt phẳng, có độ lớn bằng nhau và từng đôi một làm thành góc <span class="math inline">\(120^\circ\)</span>. Chứng minh rằng đó là hệ lực cân bằng nhau.</p>
+<p><strong>Ví dụ 2</strong>. Lực <span class="math inline">\(\vec{F}\)</span> phải có giá trị bao nhiêu để kéo đều một vật có khối lượng <span class="math inline">\(m\)</span> trượt đều trên mặt phẳng ngang? Biết <span class="math inline">\(\vec{F}\)</span> hợp với phương ngang một góc <span class="math inline">\(\alpha = 60^\circ\)</span> và lực ma sát giữa vật và mặt phẳng ngang bằng 20 N.</p>
+<p><img src="images/example2_p196.svg" class="img-fluid" style="width:40.0%"></p>
+<p><strong>Ví dụ 3</strong>. Vật <span class="math inline">\(m = 1\)</span> kg treo tại trung điểm C của dây AB. Tính lực căng dây AC và BC, biết <span class="math inline">\(\alpha = 30^\circ\)</span>. Lấy <span class="math inline">\(g = 10\)</span> m/s<sup>2</sup>.</p>
+<p><img src="images/example3_p196.svg" class="img-fluid" style="width:40.0%"></p>
+<p><strong>Ví dụ 4</strong>. Một đèn tín hiệu giao thông được treo ở ngã tư nhờ một dây cáp có trọng lượng không đáng kể. Hai đầu dây cáp được giữ bằng hai cột đèn AA’ và BB’ cách nhau 8 m. Trọng lượng đèn là 60 N, được treo vào điểm giữa O của dây cáp, làm dây võng xuống 0,5 m. Tính lực căng của dây.</p>
+<p><img src="images/example4_p197.svg" class="img-fluid" style="width:50.0%"></p>
+<p><strong>Ví dụ 5</strong>. Một vật <span class="math inline">\(m = 1.2\)</span> kg được treo như hình vẽ. Thanh ngang có khối lượng không đáng kể, dây không dãn. Biết AB = 20 cm, AC = 48cm. Lấy g = 10 m/s<sup>2</sup>. Tính<br>
+a. Lực căng của dây treo.<br>
+b. Phản lực của bức tường tác dụng lên thanh AB.</p>
+<p><img src="images/example5_p198.svg" class="img-fluid"></p>
+<p><strong>Ví dụ 6</strong>. Quả cầu <span class="math inline">\(m = 4\)</span> kg, bán kính <span class="math inline">\(R = 15\)</span> cm tựa vào tường trơn nhẵn và được giữ nằm yên nhờ một dây treo gắn vào tường tại A, chiều dài dây AB = 15 cm. Tìm lực căng của dây và lực nén của quả cầu lên bức tường. Lấy g = 10 m/s<sup>2</sup>.</p>
+<p><img src="images/example6_p198.svg" class="img-fluid" style="width:50.0%"></p>
+<p><strong>Ví dụ 7</strong>. Vật m = 2 kg treo trên trần và tường bằng các dây AB, AC. Xác định lực căng của các dây biết <span class="math inline">\(\alpha = 60^\circ, \beta = 135^\circ\)</span>. Lấy g = 10 m/s<sup>2</sup>.</p>
+<p><img src="images/example7_p199.svg" class="img-fluid" style="width:50.0%"></p>
+</section>
+<section id="bài-tập-tự-luyện" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="bài-tập-tự-luyện">Bài tập tự luyện</h3>
+<p><strong>Bài 1-13</strong>. Ba lực đồng phẳng <span class="math inline">\(F_1 = F_2 = F_3 = 10\)</span>N. Biết <span class="math inline">\(\vec{F}_1\)</span> hợp với <span class="math inline">\(\vec{F}_2\)</span> và <span class="math inline">\(\vec{F}_2\)</span> hợp với <span class="math inline">\(\vec{F}_3\)</span> góc <span class="math inline">\(60^\circ\)</span>. Tìm hợp lực của chúng.</p>
+<p><strong>Bài 2-13</strong>. Thuyền nằm yên bên bờ sông như hình vẽ. Biết <span class="math inline">\(\alpha = 60^\circ\)</span>, lực căng dây T = 100 N. Tìm lực do gió và nước tác dụng lên thuyền.</p>
+<p><strong>Bài 3-13</strong>. Vật nặng m chuyển động thẳng đều trên mặt phẳng ngang nhờ hai dây kéo nằm trong mặt phẳng song song với mặt phẳng ngang và hợp với nhau góc <span class="math inline">\(\alpha\)</span> không đổi. Lực kéo đặt vào mỗi dây là F. Tìm hệ số ma sát giữa vật và mặt phẳng ngang.</p>
+<p><strong>Bài 4-13</strong>. Một sợi dây được căng ngang giữa điểm A, B cách nhau 8 m. Vật nặng m = 6 kg treo vào trung điểm O của dây làm dây võng xuống 0.5 m. Tính lực căng dây. Lấy g = 10 m/s<sup>2</sup>.</p>
+<p><strong>Bài 5-13</strong>. Vật m = 20 kg được giữ vào tường nhờ dây treo AC và thanh nhẹ AB. Cho <span class="math inline">\(\alpha = 45^\circ, \beta = 60^\circ\)</span>. Tính lực căng dây AC và lực đàn hồi của thanh AB.</p>
+<p><img src="./images/exercise5_p204.svg" class="img-fluid" style="width:30.0%"></p>
+<p><strong>Bài 6-13</strong>. Cho hệ cân bằng như hình vẽ. Tìm <span class="math inline">\(m_1\)</span> và lực nén của <span class="math inline">\(m_1\)</span> lên sàn. Biết <span class="math inline">\(m_1 = 2\)</span> kg, <span class="math inline">\(m_2 = 4\)</span> kg, <span class="math inline">\(\alpha = 30^\circ\)</span>. Bỏ qua ma sát.</p>
+<p><strong>Bài 7-13</strong>. Cho hệ cân bằng như hình vẽ. Các lực căng dây <span class="math inline">\(T_{AB} = 80\)</span> N, <span class="math inline">\(T_{AC} = 96\)</span> N, góc <span class="math inline">\(\widehat{BAC} = 60^\circ\)</span>. Tìm m và <span class="math inline">\(\alpha_1, \alpha_2\)</span>.</p>
+<p><img src="./images/exercise7_p204.svg" class="img-fluid" style="width:50.0%"></p>
+<p><strong>Bài 8-13</strong>. Viên bi B có khối lượng m = 100 g treo vào điểm cố định A nhờ dây AB và năm trên mặt cầu tâm O bán kính r = 10 cm. Khoảng cách từ A đến mặt cầu AC = d = 15 cm, chiều dài dây AB = l = 20 cm, đoạn AO thẳng đứng. Tình lực căng dây và lực do quả cầu nén lên mặt cầu.</p>
+<p><img src="./images/exercise8_p205.svg" class="img-fluid" style="width:40.0%"></p>
+</section>
+</section>
+<section id="các-loại-lực" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="các-loại-lực"><span class="header-section-number">3.2</span> Các loại lực</h2>
+<p>Lực hấp dẫn: Là lực hút của hai vật bất kỳ. Lực hấp dẫn tỷ lệ với tích khối lượng của hai vật và tỷ lệ nghịch với bình phương khoảng cách giữa chúng. <span class="math display">\[
+  F_{hd} = G \cdot \frac{m_1 m_2}{r^2}
+\]</span> với <span class="math inline">\(G\)</span> là hằng số hấp dẫn, <span class="math inline">\(G = 6.67 \cdot 10^{-11}\)</span> Nm<sup>2</sup>/kg<sup>2</sup>.</p>
+<p>Trọng lực là lực hấp dẫn mà Trái đất tác dụng lên vật: <span class="math display">\[
+  P = mg
+\]</span></p>
+<p>Biểu thức gia tốc trọng trường <span class="math display">\[
+  g = G \cdot \frac{M}{R + h}^2
+\]</span> với <span class="math inline">\(G\)</span> là hằng số hấp dẫn, <span class="math inline">\(M\)</span> là khối lượng Trái đất, <span class="math inline">\(R\)</span> là bán kính Trái đất, <span class="math inline">\(h\)</span> là độ cao của vật so với mặt đất.</p>
+<p><strong>Lực căng</strong> là lực được sinh ra khi một vật, chẳng hạn như một sợi dây, bị kéo. Lực căng dây là kết quả của các liên kết điện từ giữa các phân tử vật chất cấu tạo nên sợ dây.</p>
+<p>Trong đa số trường hợp, chúng ta sẽ giả định rằng sợi dây có khối lượng không đáng kể. Khi đó, lực căng <span class="math inline">\(T\)</span> sẽ như nhau tại mọi điểm trên sợi dây. Lực căng dây có chiều dọc theo sợi dây.</p>
+<p><strong>Phản lực</strong>. Khi một vật chạm vào một vật khác, luôn có một lực tương tác hoặc phản lực giữa hai vật. Lực này vuông góc với mặt phẳng tiếp xúc của hai vật.</p>
+<p><strong>Lực cản</strong> là lực làm cản trở chuyển động của một vật di chuyển trong một môi trường chất lỏng hoặc khí. Ví dụ như lực cản không khí khi xe di chuyển. Lực cản có chiều ngược với chiều chuyển động của vật và có độ lớn phụ thuộc vào tốc độ và hình dạng của vật. Tốc độ chuyển động càng lớn, lực cản càng lớn.</p>
+<p>Lực đẩy archimedes. Khi vật được đặt trong một chất lỏng, vật sẽ chịu thêm tác động của một lực đẩy hướng lên. Lực này có độ lớn bằng với trọng lượng của phần chất lỏng bị vật chiếm chỗ. <span class="math display">\[
+  F_A = \rho Vg
+\]</span> với <span class="math inline">\(\rho\)</span> là khối lượng riêng của chất lỏng, <span class="math inline">\(g\)</span> là gia tốc trọng lượng, và <span class="math inline">\(V\)</span> là thể tích phần chất lỏng bị chiếm chỗ.</p>
+<p><strong>Lực ma sát</strong></p>
+<p>Lực ma sát là lực sinh ra khi một vật trượt trên một vật khác, và được gọi là lực ma sát động. Lực ma sát động có xu hướng cản trở chuyển động, chiều ngược với chiều chuyển động. Độ lớn lực ma sát động: <span class="math display">\[
+  F_{ms} = \mu_d N
+\]</span> với <span class="math inline">\(\mu_d\)</span> là hệ số ma sát động, <span class="math inline">\(N\)</span> là phản lực của mặt phẳng tác động lên vật.</p>
+<p>Lực ma sát cũng sinh ra khi vật có xu hướng chuyển động dù chưa thực sự chuyển động, được gọi là lực ma sát tĩnh. Lực ma sát tĩnh có xu hướng giữ cho vật tiếp tục đứng yên, có chiều ngược với chiều của ngoại lực tác động. Độ lớn của ma sát nghỉ: <span class="math display">\[
+  F_{msn} = \mu_n N
+\]</span> với <span class="math inline">\(\mu_n\)</span> là hệ số ma sát nghỉ, <span class="math inline">\(N\)</span> là phản lực. Vì <span class="math inline">\(\mu_n &gt; \mu_d\)</span> nên lực mà sát nghỉ luôn lớn hơn lực ma sát động, <span class="math inline">\(F_{msn} &gt; F_{ms}\)</span>.</p>
+</section>
+<section id="định-luật-newton" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="định-luật-newton"><span class="header-section-number">3.3</span> Định luật Newton</h2>
+<p><strong>Định luật I Newton</strong>. Nếu một vật không chịu tác dụng của lực nào hoặc chịu tác dụng của các lực có hợp lực bằng <span class="math inline">\(0\)</span>, thì nó giữ nguyên trạng thái đứng yên hoặc chuyển động thẳng đều.</p>
+<p>Ta gọi vật không chịu tác dụng của vật nào khác là vật cô lập. Tuy nhiên, trên thực tế không có vật nào hoàn toàn cô lập.</p>
+<p><strong>Định luật II Newton</strong>. Gia tốc của một vật luôn cùng hướng với lực tác dụng lên vật. Độ lớn của vector gia tốc tỷ lệ thuận với độ lớn của vector lực tác dụng lên vật và tỷ lệ nghịch với khối lượng của vật. <span class="math display">\[
+  \vec{a} = \frac{\vec{F}}{m} \qquad \text{hay} \qquad  \vec{F} = m \vec{a}
+\]</span></p>
+<p><strong>Định luật III Newton</strong>. Khi vật A tác dụng lên vật B một lực, thì vật B cũng tác dụng trở lại vật A một lực. Hai lực này là hai lực trực đối. <span class="math display">\[
+  \vec{F}_{AB} = -\vec{F}_{BA}
+\]</span> Trong hai lực <span class="math inline">\(\vec{F}_{AB}\)</span> và <span class="math inline">\(\vec{F}_{BA}\)</span>, ta gọi một lực là <em>lực tác dụng</em>, lực kia là <em>phản lực</em>.</p>
+<p>Lưu ý rằng hai lực này không cân bằng nhau vì chúng tác dụng lên hai vật khác nhau. Lực tác dụng thuộc loại gì (hấp dẫn, đàn hồi, ma sát,…) thì phản lực cũng thuộc loại đó.</p>
+<!-- Bài tập -->
+<section id="ví-dụ-minh-hoạ-1" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="ví-dụ-minh-hoạ-1">Ví dụ minh hoạ</h3>
+<p><strong>Ví dụ 1</strong>. Tác dụng một lực có độ lớn 4 N lên vật có khối lượng 500 g đang đứng yên trên mặt bàn nằm ngang. Bỏ qua ma sát và lực cản. Gia tốc của vật bằng bao nhiêu?</p>
+<p><strong>Ví dụ 2</strong>. Một vật có khối lượng M có thể chuyển động không ma sát trên mặt phẳng nằm ngang, lần lượt tác dụng lực có độ lớn <span class="math inline">\(F_1\)</span> và <span class="math inline">\(F_2\)</span> lên vật M thì vật thu được gia tốc có độ lớn tương xứng là <span class="math inline">\(x\)</span> và <span class="math inline">\(y\)</span>. Biết <span class="math inline">\(F_1 = 5F_2\)</span> và hai gia tốc có độ lớn chênh lệnh nhau 8 m/s<sup>2</sup>. Tìm <span class="math inline">\(x\)</span> và <span class="math inline">\(y\)</span>.</p>
+<p><strong>Ví dụ 3</strong>. Một xe ô tô có khối lượng 1,2 tấn đang chuyển động với vận tốc 15 m/s thì tài xế nhìn thấy đèn tín hiệu giao thông chuyển thành màu đỏ ở phía trước. Để giảm tốc độ và dựng lại sau 5 giây thì lực hãm phanh ô tô phải là bao nhiêu?</p>
+<p><strong>Ví dụ 4</strong>. Một vật có khối lượng 10 kg bắt đầu chuyển động nhanh dần đều trên đường thẳng nằm ngang và sau khi đi được 1 m thì đạt tốc độ 0,5 m/s. Tính lực tác dụng vào vật? Bỏ qua lực cản.</p>
+<p><strong>Ví dụ 5</strong>. Lực <span class="math inline">\(F_1\)</span> tác dụng lên vật trong khoảng thời gian 0,8 giây làm vật tốc của vật tăng từ 0,4 m/s đến 0,8 m/s. Lực <span class="math inline">\(F_2\)</span> tác dụng lên vật trong khoảng thời gian 2 giây làm vận tốc của vật thay đổi từ 0,8 m/s đến 1 m/s.<br>
+a. Tính tỷ số <span class="math inline">\(\frac{F_2}{F_1}\)</span>.<br>
+b. Nếu <span class="math inline">\(F_2\)</span> tác dụng lên vật trong khoảng thời gian 1,1 giây thì vận tốc của vật thay đổi như thế nào?</p>
+<p><strong>Ví dụ 6</strong>. Một xe lăn khối lượng m = 50 kg, dước tác dụng của một lực kéo chuyển động không vận tốc đầu từ đầu đến cuối phòng mất 10 giây. Khi chất lên xe một kiện hàng, xe phải chuyển động mất 20 giây. Bỏ qua ma sát. Tìm khối lượng kiện hàng.</p>
+<p><strong>Ví dụ 7</strong>. Quả bóng A chuyển động với vận tốc 1 m/s đến đập vào quả bóng B đang đứng yên. Sau va chạm, quả bóng A dội ngược lại với vận tốc 0,1 m/s, còn bóng B chạy với vận tốc 0,55 m/s. Biết <span class="math inline">\(m_B = 200\)</span> g, tính <span class="math inline">\(m_A\)</span>.</p>
+<p><strong>Ví dụ 8</strong>. Một vật chịu tác động của lực F ngược chiều với hướng chuyển động thẳng của vật trong thời gian 6 giây, tốc độ giảm từ 8 m/s xuống còn 5 m/s. Trong 10 giây kế tiếp lực tác dụng tăng gấp đôi về độ lớn còn hướng không đổi. Tính tốc độ của vật ở thời điểm cuối.</p>
+<p><strong>ví dụ 9</strong>. Đo những quãng đường đi được của một vật chuyển động thẳng trong các khoảng thời gian liên tiếp bằng nhau và bằng 1,5 giây, người ta thấy quãng đường sau dài hơn quãng đường trước 90 cm. Tính lực tác dụng lên vật, biết khối lượng của vật là m = 250 g.</p>
+</section>
+<section id="bài-tập-tự-luyện-1" class="level3 unnumbered">
+<h3 class="unnumbered anchored" data-anchor-id="bài-tập-tự-luyện-1">Bài tập tự luyện</h3>
+<p><strong>Bài 1-8/</strong> Lực F truyền cho vật khối lượng <span class="math inline">\(m_1\)</span> gia tốc 2 m/s², truyền cho vật khối lượng <span class="math inline">\(m_2\)</span> gia tốc 6 m/s². Hỏi lực F sẽ truyền cho vật khối lượng <span class="math inline">\(m = m_1 + m_2\)</span> gia tốc bao nhiêu?</p>
+<p><strong>Bài 2-8/</strong> Một ô tô có khối lượng <span class="math inline">\(m = 1\)</span> tấn, sau khi khởi hành được 20 s trên đường thẳng thì đạt tốc độ 54 km/h. Bỏ qua ma sát.<br>
+a. Tính lực kéo của ô tô.<br>
+b. Nếu tăng lực kéo lên 1,5 lần thì sau khi khởi hành 20 s ô tô có tốc độ là bao nhiêu?</p>
+<p><strong>Bài 3-8/</strong> Một ô tô khối lượng 1 tấn đang chuyển động với vận tốc 72 km/h thì hãm phanh, đi thêm được 50 m rồi dừng lại. Tính lực hãm.</p>
+<p><strong>Bài 4-8/</strong> Một xe tải khối lượng 2 tấn đang chạy thì hãm phanh, đi thêm thời gian 3 s với quãng đường 15 m thì dừng lại. Xác định vận tốc xe khi hãm phanh và tính lực hãm.</p>
+<p><strong>Bài 5-8/</strong> Một vật có khối lượng 20 kg, bắt đầu chuyển động dưới tác dụng của một lực kéo không đổi, đi được quãng đường <span class="math inline">\(s\)</span> trong khoảng thời gian 10 s. Đặt thêm lên nó một vật khác có khối lượng 10 kg. Để thực hiện được quãng đường 2 s và cũng với lực kéo nói trên, thời gian chuyển động phải bằng bao nhiêu?</p>
+<p><strong>Bài 6-8/</strong> Một vật có khối lượng <span class="math inline">\(m\)</span> chuyển động trên đoạn đường MN chịu tác dụng của lực F và tăng vận tốc từ 0 đến 20 m/s trong thời gian <span class="math inline">\(t\)</span>. Trên đoạn đường NQ tiếp theo vật chịu tác dụng của lực N và tăng vận tốc đến 30 m/s cũng trong thời gian <span class="math inline">\(t\)</span>.<br>
+a. Tính tỉ số <span class="math inline">\(\frac{F}{N}\)</span>.<br>
+b. Vật chuyển động trên đoạn đường QP trong thời gian <span class="math inline">\(3t\)</span> vẫn dưới tác dụng của lực N. Tìm vận tốc của vật tại P.</p>
+<p><strong>Bài 7-8/</strong> Biết lực phát động của động cơ xe luôn không đổi.Khi xe chở hàng nặng 2 tấn thì sau khi khởi hành 10 s đi được 50 m.Khi xe không chở hàng thì sau khi khởi hành 10 s đi được 100 m.Tính khối lượng của xe.</p>
+<p><strong>Bài 8-8/</strong> Xe lăn có khối lượng 10 kg, khi đẩy bằng lực <span class="math inline">\(F = 20\)</span> N nằm ngang thì xe chuyển động thẳng đều. Khi chất lên xe một kiện hàng, phải tác dụng lực của <span class="math inline">\(F' = 60\)</span> N nằm ngang để xe chuyển động thẳng đều. Biết lực ma sát của mặt sàn tỉ lệ với khối lượng xe. Tìm khối lượng kiện hàng.</p>
+<p><strong>Bài 9-8/</strong> Vật chịu tác dụng của lực trong khoảng thời gian 0,6 s làm vận tốc của nó thay đổi từ 8 cm/s đến 5 cm/s. Tiếp đó tăng độ lớn lực lên gấp đôi trong khoảng thời gian 2,2 s nhưng vẫn giữ nguyên hướng của lực. Xác định vận tốc vật vào thời điểm cuối.</p>
+<p><strong>Bài 10-8/</strong> Có hai vật: vật <span class="math inline">\(m_1\)</span> ban đầu đứng yên còn vật <span class="math inline">\(m_2\)</span> chuyển động thẳng đều với vận tốc <span class="math inline">\(v_0\)</span>. Hỏi có thể đặt vào hai vật hai lực như nhau (cùng độ lớn và cùng hướng) trong một thời gian như nhau, để chúng có cùng một vận tốc tại cùng một thời điểm sau đó hay không?</p>
+<p><strong>Bài 11-8/</strong> Đo quãng đường một vật chuyển động thẳng đi được trong khoảng thời gian 1,5 s liên tiếp, người ta thấy quãng đường sau dài hơn quãng đường trước 90 cm. Tính lực tác dụng lên vật, biết <span class="math inline">\(m = 150\)</span> g.</p>
+<p><strong>Bài 12-8/</strong> Từ A, xe I chuyển động thẳng nhanh dần đều với vận tốc đầu 5 m/s đuổi theo xe II khởi hành cùng lúc tại B cách <span class="math inline">\(A = 30\)</span> m. Xe II chuyển động thẳng nhanh dần đều không vận tốc đầu cùng hướng xe I. Biết khoảng cách ngắn nhất giữa hai xe là 5 m. Bỏ qua ma sát, biết <span class="math inline">\(m_1 = m_2 = 1\)</span> tấn và <span class="math inline">\(a_2 = 2a_1\)</span>. Tính lực kéo động cơ mỗi xe.</p>
+<p><strong>Bài 13-8/</strong> Hai chiếc xe lăn đặt nằm ngang, đầu xe A có gắn một lò xo nhỏ, nhẹ. Đặt hai xe sát nhau để lò xo bị nén lại rồi buông tay. Sau đó hai xe chuyển động, đi được các quãng đường <span class="math inline">\(S_1 = 1\)</span> m, <span class="math inline">\(S_2 = 2\)</span> m trong cùng thời gian <span class="math inline">\(t\)</span>, bỏ qua ma sát. Tìm tỉ số khối lượng của hai xe.</p>
+<p><strong>Bài 14-8/</strong> Hai quả bóng áp sát vào nhau trên mặt phẳng ngang. Khi buông tay, hai quả bóng lăn được những quãng đường 9 m và 4 m rồi dừng lại. Biết sau khi rời nhau, hai quả bóng chuyển động chậm dần đều với cùng gia tốc. Tìm tỉ số khối lượng hai quả bóng.</p>
+<p><strong>Bài 15-8/</strong> Quả bóng khối lượng 200 g bay với tốc độ 72 km/h đến đập vào tường và bật lại với độ lớn tốc độ không đổi (hình vẽ). Biết va chạm của bóng với tường tuân theo định luật phản xạ của gương phẳng (góc phản xạ bằng góc tới) và bóng đến đập vào tường với góc tới 30°, thời gian va chạm là 0,05 s. Tính lực do tường tác dụng lên bóng.</p>
+<p><strong>Bài 16-8/</strong> Hai hòn bi có khối lượng bằng nhau đặt trên bàn nhẵn. Hòn bi 1 chuyển động với vận tốc <span class="math inline">\(v_0\)</span> đến đập vào hòn bi 2 đang đứng yên. Sau va chạm chúng chuyển động theo hai hướng vuông góc nhau với vận tốc <span class="math inline">\(v_1 = 4\)</span> m/s và <span class="math inline">\(v_2 = 3\)</span> m/s. Tính <span class="math inline">\(v_0\)</span> và góc lệch của hòn bi 1.</p>
+<p><strong>Bài 17-8/</strong> Một xe A khối lượng <span class="math inline">\(m_A\)</span> đang chuyển động với tốc độ 3,6 km/h đến đụng vào xe B đang đứng yên. Sau va chạm xe A dội lại với tốc độ 0,1 m/s còn xe B chạy tới với tốc độ 0,55 m/s. Cho <span class="math inline">\(m_B = 200\)</span> g và hai xe cùng nằm trên đường thẳng. Tìm <span class="math inline">\(m_A\)</span>.</p>
+<p><strong>Bài 18-8/</strong> Một quả cầu khối lượng 2 kg đang bay với tốc độ 4 m/s đến đập vào quả cầu II đang đứng yên trên cùng một đường thẳng. Sau va chạm, quả cầu I có tốc độ 1 m/s và quả cầu II có tốc độ 1,5 m/s. Tính khối lượng quả cầu II.</p>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
+  <div class="nav-page nav-page-previous">
+      <a href="./motion.html" class="pagination-link" aria-label="Động học">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Động học</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

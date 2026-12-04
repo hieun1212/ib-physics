@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="vi" xml:lang="vi"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.26">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>2&nbsp; Động học – Vật lý</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -30,18 +36,19 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./forces.html" rel="next">
 <link href="./measure.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-70a47bd5681a7291082a5b9f83d58762.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-8575377b15774f46c10fa1d7752ca172.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -71,7 +78,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -103,17 +110,17 @@ window.Quarto = {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./motion.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Động học</span></a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./motion.html"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Động học</span></a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -124,7 +131,7 @@ window.Quarto = {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Site">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Vật lý</a> 
@@ -155,13 +162,19 @@ window.Quarto = {
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Động học</span></span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./forces.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Động lực học chất điểm</span></span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
@@ -195,7 +208,7 @@ window.Quarto = {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -221,15 +234,15 @@ window.Quarto = {
 <p><strong>Vị trí của vật chuyển động tại các thời điểm:</strong></p>
 <p>Để xác định vị trí của vật chuyển động tại các thời điểm ta chọn một hệ tọa độ gắn với vật làm mốc, một mốc thời gian và đồng hồ đo thời gian, gọi là <strong><em>hệ quy chiếu</em></strong>.</p>
 <p>Nếu vật chuyển động trên một đường thẳng, để khảo sát vị trí của vật ta chỉ cần chọn một trục Ox trùng với quỹ đạo của vật.</p>
-<p><img src=".\images/x-axis.png" class="img-fluid" style="width:70.0%"></p>
+<p><img src="./images/x-axis.png" class="img-fluid" style="width:70.0%"></p>
 <p>Nếu vật chuyển động trong một mặt phẳng, để khảo sát vị trí của vật ta chọn hai trục Ox, Oy vuông góc nhau.</p>
-<p><img src=".\images/xy-axes.svg" class="img-fluid" style="width:50.0%"></p>
+<p><img src="./images/xy-axes.svg" class="img-fluid" style="width:50.0%"></p>
 <p><strong>Độ dịch chuyển:</strong></p>
 <p>Độ dịch chuyển là một vectơ cho biết độ dài, phương và hướng của sự thay đổi vị trí của vật. Kí hiệu là <span class="math inline">\(\vec{d}\)</span>.</p>
 <p>Vật đi từ A đến B rồi đi từ B đến C thì độ dịch chuyển là vector $ = $.</p>
 <p><em>(Sơ đồ minh họa: Vật di chuyển từ</em> <span class="math inline">\(A \rightarrow B \rightarrow C\)</span>, độ dịch chuyển tổng hợp là <span class="math inline">\(\vec{d} = \vec{AC}\)</span>)</p>
 <p><strong>Độ dịch chuyển và quãng đường:</strong> Chỉ khi vật chuyển động thẳng theo một chiều (không đổi chiều) thì độ lớn của độ dịch chuyển bằng với quãng đường đi được của vật. Còn các trường hợp còn lại thì độ dịch chuyển và quãng đường là khác nhau.</p>
-<p><img src=".\images/displacement_distance.png" class="img-fluid" style="width:70.0%"></p>
+<p><img src="./images/displacement_distance.png" class="img-fluid" style="width:70.0%"></p>
 <p><strong>Tổng hợp độ dịch chuyển:</strong> Độ dịch chuyển là đại lượng vectơ nên khi tổng hợp độ dịch chuyển sẽ tuân theo quy tắc cộng vectơ (quy tắc hình bình hành). Trong ví dụ trên ta có: <span class="math inline">\(\vec{d} = \overrightarrow{AB} + \overrightarrow{BC}\)</span></p>
 </section>
 <section id="tốc-độ-và-vận-tốc" class="level2" data-number="2.2">
@@ -269,7 +282,7 @@ window.Quarto = {
 <p><strong>Đồ thị vận tốc theo thời gian:</strong></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/velocity-time-plot-uniform.png" class="img-fluid figure-img" style="width:70.0%"></p>
+<p><img src="./images/velocity-time-plot-uniform.png" class="img-fluid figure-img" style="width:70.0%"></p>
 <figcaption>Đồ thị vận tốc theo thời gian của chuyển động tăẳng đều</figcaption>
 </figure>
 </div>
@@ -282,7 +295,7 @@ window.Quarto = {
 <div id="fig-particle-position" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-particle-position-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src=".\images/displacement_time_plot.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%">
+<img src="./images/displacement_time_plot.svg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-particle-position-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Hình&nbsp;2.1: Đồ thị độ dịch chuyển - thời gian của chuyển động thẳng đều
@@ -294,7 +307,7 @@ Hình&nbsp;2.1: Đồ thị độ dịch chuyển - thời gian của chuyển �
 <p><strong>Bài 1.</strong> Một ô tô chuyển động thẳng đều với vận tốc 95 km/h trên đường quốc lộ song song với đường ray của một tàu hỏa đang chuyển động thẳng đều với vận tốc 75 km/h. Ô tô và tàu hỏa chuyển động cùng chiều. Biết chiều dài của tàu hỏa là 1.3 km. Hỏi sau bao lâu thì ô tô vượt qua hết chiều dài tàu hỏa và quãng đường ô tô đi được trong thời gian đó. Kết quả bài toán sẽ ra sao nếu ô tô và tàu hỏa đi ngược chiều.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise-car-train.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+<p><img src="./images/exercise-car-train.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
 </figure>
 </div>
 <p><strong>Bài 2.</strong> Lúc 7 giờ sáng một xe ô tô xuất phát ưừ tỉnh A đi đến tỉnh B với tốc độ 60 km/h. Nửa giờ sau, một ô tô khác xuất phát từ tỉnh B đi đến tỉnh A với tốc độ 40 km/h. Coi đường đi giữa hai tỉnh A và B là đường thẳng, cách nhau 180 km và các ô tô chuyển động thằng đều.</p>
@@ -339,7 +352,7 @@ Hình&nbsp;2.1: Đồ thị độ dịch chuyển - thời gian của chuyển �
 \]</span></p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/Figure9-page37.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:75.0%"></p>
+<p><img src="./images/Figure9-page37.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:75.0%"></p>
 </figure>
 </div>
 <p>Phương trình (3) của chuyển động biến đổi đều có thể viết đầy đủ như sau: <span class="math display">\[ x = x_{0} + v_{0}t + \frac{at^2}{2} \]</span></p>
@@ -357,25 +370,25 @@ b. Tính thời gian mà vật đi được quãng đường 50 m kể từ <spa
 <p><strong>Bài 8.</strong> Một đoàn tàu dài <span class="math inline">\(75\)</span> m bắt đầu tăng tốc chuyển động thẳng nhanh dần đều từ trạng thái nghỉ. Khi đầu tàu đi ngang qua một công nhân đường sắt đứng cách vị trí nó xuất phát <span class="math inline">\(180\text{ m}\)</span> thì đầu tàu có vận tốc <span class="math inline">\(18\text{ m/s}\)</span>. Tính vận tốc của đoàn tàu khi nó vượt qua người công nhân, thời gian để tàu vượt qua người công nhân.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise4_p13.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%"></p>
+<p><img src="./images/exercise4_p13.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%"></p>
 </figure>
 </div>
 <p><strong>Bài 9.</strong> Một quả bóng chày được ném ra từ tay một vận động viên với vận tốc 43 m/s. Biết quả bóng được tăng tốc từ trạng thái nghỉ và di chuyển một đoạn khoảng 3.5 m trước khi rời khỏi tay vận động viên. Tính gia tốc trung bình của quả bóng chày.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise5_p13.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:35.0%"></p>
+<p><img src="./images/exercise5_p13.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:35.0%"></p>
 </figure>
 </div>
 <p><strong>Bài 10.</strong> An và Tâm đang thi chạy bộ. Khi An còn cách vạch đích 22 m thì cô ấy có vận tốc tức thời là 4.0 m/s và ở sau Tâm 5.0 m, khi đó Tâm có vận tốc tức thời 5.0 m/s. Tâm nghĩ rằng cô dễ dàng chiến thắng An nên trong chặng đường còn lại Tâm chuyển động chậm dần đều với gia tốc 0.4 m/s<sup>2</sup>. An phải tăng tốc nhanh dần đều với gia tốc là bao nhiêu để có thể đến vạch đích cùng lúc với Tâm.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise6_p14.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%"></p>
+<p><img src="./images/exercise6_p14.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%"></p>
 </figure>
 </div>
 <p><strong>Bài 11.</strong> Một ô tô bắt đầu chuyển động thẳng từ trạng thái nghỉ với gia tốc 2 m/s<sup>2</sup>. Sau bao lâu ô tô đi được quãng đường 30 m.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise7_p14.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%"></p>
+<p><img src="./images/exercise7_p14.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:50.0%"></p>
 </figure>
 </div>
 <p><strong>Bài 1-5/</strong> Một đoàn tàu đang chạy với tốc độ 54 km/h, thì hãm phanh, sau 30 giây thì dừng hẳn. Sau thời gian 20 giây, kể từ lúc hãm phanh, đoàn tàu có tốc độ là bao nhiêu?</p>
@@ -509,7 +522,7 @@ Vật A bắt đầu chuyển động từ gốc O với <span class="math inlin
 </section>
 <section id="rơi-tự-do" class="level2" data-number="2.5">
 <h2 data-number="2.5" class="anchored" data-anchor-id="rơi-tự-do"><span class="header-section-number">2.5</span> Rơi tự do</h2>
-<div class="callout callout-style-simple callout-none no-icon callout-titled" title="Định nghĩa">
+<div class="callout callout-style-simple callout-none no-icon callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
@@ -752,14 +765,23 @@ b. Phương trình chuyển động của vật theo phương Oy là: <span clas
 <p><strong>Bài 1.</strong> Từ độ cao H = 10 m, người ta ném một vật lên cao theo phương thẳng đứng với vận tốc <span class="math inline">\(v_{0} = 20\)</span> m/s. Lấy <span class="math inline">\(g = 10\)</span> m/s<sup>2</sup>. Tính:<br>
 a. Thời gian để vật lên đến độ cao cực đại và độ cao cực đại đó.<br>
 b. Vận tốc của vật khi rơi đến mặt đất và thời gian từ lúc ném vật đến lúc rơi đến đất.</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: a) t = 2s, <span class="math inline">\(h_{\text{max}}\)</span> = 30m, b) t = 4.45 s, v = 24.5 m/s</p>
+</div>
 <p><strong>Bài 2.</strong> Hai vật được ném thẳng đứng lên cao từ cùng một điểm với <span class="math inline">\(v_{0} = 25\)</span> m/s, vật II sau vật I khoảng thời gian <span class="math inline">\(t_{0} = 0.5\)</span> s. Lấy <span class="math inline">\(g = 10\)</span> m/s<sup>2</sup>.<br>
 a. Hỏi hai vật gặp nhau sau khi ném vật II bao lâu và ở độ cao nào?<br>
 b. Tìm điều kiện của <span class="math inline">\(t_{0}\)</span> để hai vật có thể gặp nhau?</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: a) t = 2.25 s, h = 30.94 m, b) <span class="math inline">\(t_0 \leq 5\)</span> s</p>
+</div>
 <p><strong>Bài 3.</strong> Một vật được ném theo phương ngang, sau thời gian <span class="math inline">\(0.5\)</span> s vật rơi cách vị trí ném 5 m. Tìm:<br>
 a. Độ cao của nơi ném vật.<br>
 b. Vật tốc lúc ném vật.<br>
 c.&nbsp;Vận tốc khi vật chạm đất.<br>
 d.&nbsp;Góc hợp bởi phương vận tốc và phương ngang sau khi ném 0.2 s. Lấy <span class="math inline">\(g = 10\)</span> m/s<sup>2</sup>.</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: a) h = 1.25 m, b) <span class="math inline">\(v_0\)</span> = 10 m/s, c) v = 11.18 m/s, d) <span class="math inline">\(\alpha = 11^\circ\)</span></p>
+</div>
 <!-- Bài tập từ IB-physic -->
 <p><strong>Bài 4</strong>. Một quả bóng lăn khỏi bàn theo phương ngang với tốc độ 2 m/s. Bàn cao 1.3 m. Tính khoảng cách từ chân bàn đến vị trí bóng rơi trên mặt đất.</p>
 <p><strong>Bài 5</strong>. Hai vật nằm trên cùng một đường thẳng đứng, từ độ cao lần lượt là 4 m và 8 m, được ném theo phương ngang với vật tốc 4 m/s.<br>
@@ -784,14 +806,20 @@ c.&nbsp;Độ cao lớn nhất mà hòn đá đạt đến. Lấy <span class="m
 <p><strong>Bài 11</strong>. Một vận động viên nhảy từ một bờ sông này qua bên kia sông như hình vẽ. Hỏi vận động viên phải nhảy với vận tốc ban đầu tối thiểu bằng bao nhiêu để có thể qua được bờ bên kia. Lấy <span class="math inline">\(g = 10\)</span> m/s<sup>2</sup>, bỏ qua lực cản không khí.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise20_p22.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+<p><img src="./images/exercise20_p22.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
 </figure>
+</div>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: <span class="math inline">\(v_0 = 4\sqrt{5}\)</span> m/s</p>
 </div>
 <p><strong>Bài 12</strong>. Một người lính cứu hoả đứng cách toà nhà một khoảng <span class="math inline">\(d = 10\)</span>m, hướng dòng nước từ vòi chữa cháy theo một góc <span class="math inline">\(\theta\)</span> so với phương ngang như hình vẽ. Biết vận tốc dòng nước khi ra khỏi vòi là 15 m/s và coi như vòi nước gần sát mặt đất. Tìm góc <span class="math inline">\(\theta\)</span> để dòng nước có thể rơi vào trúng một đám cháy ở độ cao <span class="math inline">\(h = 8.6\)</span>m.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise21_p22.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+<p><img src="./images/exercise21_p22.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
 </figure>
+</div>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: <span class="math inline">\(\theta = 70^\circ\)</span> hoặc <span class="math inline">\(\theta = 60^\circ\)</span></p>
 </div>
 <p><strong>Bài 13</strong>. Một vận động viên trượt tuyết rời khỏi máng trượt với vận tốc v = 10m/s hướng lên hợp với phương ngang một góc θ = 15°. Nơi cô ấy tiếp đất là một sườn dốc nghiêng một góc φ = 50°, bỏ qua lực cản của không khí.<br>
 a. Tìm khoảng cách từ vị trí vận động viên rời máng trượt đến vị trí vận động viên tiếp đất.<br>
@@ -802,7 +830,7 @@ b. Tìm độ cao của quả bóng so với đỉnh bức tường khi nó bay 
 c.&nbsp;Tìm khoảng cách theo phương ngang từ bức tường đến điểm rơi của quả bóng trên sân thượng.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise23_p23.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+<p><img src="./images/exercise23_p23.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
 </figure>
 </div>
 <p><strong>Bài 15</strong>. Một vận động viên quần vợt đang giao một quả bóng theo phương ngang. Quả bóng được đánh đi ở độ cao 2,5m và cách lưới theo phương ngang một đoạn 15m, lưới có chiều cao 0,9m.<br>
@@ -810,37 +838,53 @@ a. Hỏi tốc độ ban đầu tối thiểu của bóng là bao nhiêu để n
 b. Quả bóng sẽ chạm đất ở đâu nếu nó vừa lọt qua được lưới (sẽ là tốt nhất nếu quả bóng rơi cách lưới trong vòng 7m)</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/exercise24_p23.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
+<p><img src="./images/exercise24_p23.jpg" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%"></p>
 </figure>
 </div>
-<!-- Bài tập từ sách bồi dưỡng hình học bài 7 -->
-<!-- **Bài 1-7/** Một vật rơi tự do từ độ cao h. Cùng lúc đó một vật khác được ném thẳng đứng xuống từ độ cao H ( H > h) với vận tốc ban đầu v₀. Hai vật tới đất cùng một lúc. Tìm v₀.
-
-**Bài 2-7/** Người ta ném đồng thời hai vật lên cao theo phương thẳng đứng. Vật I từ mặt đất với v₀₁ = 20 m/s và vật II từ độ cao H = 5 m với v₀₂ = 10 m/s. Hai vật gặp nhau sau thời gian bao lâu? Lấy g = 10 m/s².
-
-**Bài 3-7/** Một quả bóng được ném theo phương ngang với tốc độ v₀ = 25 m/s và rơi xuống đất sau 3 s. Lấy g = 10 m/s².\
-a. Bóng ném từ độ cao nào?\
-b. Bóng đi xa một đoạn bằng bao nhiêu?\
-c. Tốc độ bóng khi chạm đất.
-
-**Bài 4-7/** Một quả cầu được ném theo phương ngang từ độ cao 80 m. Sau khi chuyển động được 3s vận tốc quả cầu hợp với phương ngang góc 45°.\
-a. Tìm vận tốc ban đầu của quả cầu.\
-b. Quả cầu sẽ chạm đất lúc nào? Ở đâu? Với vận tốc bao nhiêu? Lấy g = 10 m/s².
-
-**Bài 5-7/** Một thang máy chuyển động lên cao với gia tốc 2 m/s². Lúc thang máy có vận tốc 2,4 m/s thì từ trần thang máy có một vật rơi xuống. Trần thang máy cách sàn đoạn h = 2,47 m. Lấy g = 10 m/s². Hãy tính trong hệ qui chiếu gắn với mặt đất:\
-a. Thời gian vật rơi.\
-b. Độ dịch chuyển vật.\
-c. Quãng đường vật đã đi được.
-
-**Bài 6-7/** Một người làm xiếc tung các quả bóng lên cao. Quả nọ sau quả kia, quả sau rời tay người làm xiếc khi quả trước đạt độ cao cực đại. Cho biết mỗi giây có hai quả bóng được tung lên. Hỏi các quả bóng được ném lên cao bao nhiêu. Lấy g = 9,8 m/s².
-
-**Bài 7-7/** Một tên lửa được phóng theo phương thẳng đứng và chuyển động với gia tốc 2g trong thời gian động cơ hoạt động là 50 s. Lấy g = 10 m/s².\
-a. Tìm độ cao cực đại mà tên lửa đạt đến.\
-b. Tính thời gian từ lúc phóng đến lúc tên lửa trở lại mặt đất. Bỏ qua sức cản không khí và sự thay đổi của gia tốc theo độ cao.
-
-**Bài 8-7/** Một vật được ném lên thẳng đứng với vận tốc 4,9 m/s. Cùng lúc đó tại điểm có độ cao bằng độ cao cực đại mà vật lên tới, người ta ném xuống thẳng đứng một vật khác cùng với vận tốc 4,9 m/s. Sau bao lâu hai vật đụng nhau? Lấy g = 9,8 m/s².
-
-**Bài 9-7/** Một vật rơi tự do từ A ở độ cao (H + h). Vật thứ hai được phóng lên thẳng đứng với vận tốc v₀ từ mặt đất tại C.\
+<!-- Bài tập từ sách bồi dưỡng vật lý bài 7 -->
+<p><strong>Bài 1-7/</strong> Một vật rơi tự do từ độ cao h. Cùng lúc đó một vật khác được ném thẳng đứng xuống từ độ cao H ( H &gt; h) với vận tốc ban đầu v₀. Hai vật tới đất cùng một lúc. Tìm v₀.</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: <span class="math inline">\(v_0 = \frac{H - h}{2h}\sqrt{2gh}\)</span></p>
+</div>
+<p><strong>Bài 2-7/</strong> Người ta ném đồng thời hai vật lên cao theo phương thẳng đứng. Vật I từ mặt đất với v₀₁ = 20 m/s và vật II từ độ cao H = 5 m với v₀₂ = 10 m/s. Hai vật gặp nhau sau thời gian bao lâu? Lấy g = 10 m/s².</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>:</p>
+</div>
+<p><strong>Bài 3-7/</strong> Một quả bóng được ném theo phương ngang với tốc độ v₀ = 25 m/s và rơi xuống đất sau 3 s. Lấy g = 10 m/s².<br>
+a. Bóng ném từ độ cao nào?<br>
+b. Bóng đi xa một đoạn bằng bao nhiêu?<br>
+c.&nbsp;Tốc độ bóng khi chạm đất.</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: a) h = 45m, b) x = 75m, c) v = 39 m/s</p>
+</div>
+<p><strong>Bài 4-7/</strong> Một quả cầu được ném theo phương ngang từ độ cao 80 m. Sau khi chuyển động được 3s vận tốc quả cầu hợp với phương ngang góc 45°.<br>
+a. Tìm vận tốc ban đầu của quả cầu.<br>
+b. Quả cầu sẽ chạm đất lúc nào? Ở đâu? Với vận tốc bao nhiêu? Lấy g = 10 m/s².</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: a) 45 m/s, b) t = 4s, x = 120 m, v = 50 m/s</p>
+</div>
+<p><strong>Bài 5-7/</strong> Một thang máy chuyển động lên cao với gia tốc 2 m/s². Lúc thang máy có vận tốc 2,4 m/s thì từ trần thang máy có một vật rơi xuống. Trần thang máy cách sàn đoạn h = 2,47 m. Lấy g = 10 m/s². Hãy tính trong hệ qui chiếu gắn với mặt đất:<br>
+a. Thời gian vật rơi.<br>
+b. Độ dịch chuyển vật.<br>
+c.&nbsp;Quãng đường vật đã đi được.</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: a) t = 0.64 s, b) -0.512 m, c) 1.088 m</p>
+</div>
+<p><strong>Bài 6-7/</strong> Một người làm xiếc tung các quả bóng lên cao. Quả nọ sau quả kia, quả sau rời tay người làm xiếc khi quả trước đạt độ cao cực đại. Cho biết mỗi giây có hai quả bóng được tung lên. Hỏi các quả bóng được ném lên cao bao nhiêu. Lấy g = 9,8 m/s².</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: 1.23 m</p>
+</div>
+<p><strong>Bài 7-7/</strong> Một tên lửa được phóng theo phương thẳng đứng và chuyển động với gia tốc 2g trong thời gian động cơ hoạt động là 50 s. Lấy g = 10 m/s².<br>
+a. Tìm độ cao cực đại mà tên lửa đạt đến.<br>
+b. Tính thời gian từ lúc phóng đến lúc tên lửa trở lại mặt đất. Bỏ qua sức cản không khí và sự thay đổi của gia tốc theo độ cao.</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: a) 75 m, b) 272.5 s</p>
+</div>
+<p><strong>Bài 8-7/</strong> Một vật được ném lên thẳng đứng với vận tốc 4,9 m/s. Cùng lúc đó tại điểm có độ cao bằng độ cao cực đại mà vật lên tới, người ta ném xuống thẳng đứng một vật khác cùng với vận tốc 4,9 m/s. Sau bao lâu hai vật đụng nhau? Lấy g = 9,8 m/s².</p>
+<div style="text-align: right;">
+<p><strong>Đáp số</strong>: 0.125 s</p>
+</div>
+<!-- **Bài 9-7/** Một vật rơi tự do từ A ở độ cao (H + h). Vật thứ hai được phóng lên thẳng đứng với vận tốc v₀ từ mặt đất tại C.\
 a. Hai vật bắt đầu chuyển động cùng lúc. Tìm v₀ để hai vật gặp nhau ở B có độ cao h. Độ cao tối đa mà vật thứ hai lên tới là bao nhiêu? Xét trường hợp riêng khi H = h.\
 b. Vật thứ hai được phóng lên trước hoặc sau vật thứ nhất một khoảng thời gian t₀. Biết hai vật gặp nhau tại B và độ cao cực đại của vật thứ hai là h. Tìm t₀ và v₀.
 
@@ -868,13 +912,13 @@ b. Cùng lúc ném vật từ A, tại B trên mặt đất với (BH = AH) ngư
 <h2 data-number="2.7" class="anchored" data-anchor-id="tính-tương-đối-của-chuyển-động---công-thức-cộng-vận-tốc"><span class="header-section-number">2.7</span> Tính tương đối của chuyển động - Công thức cộng vận tốc</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/relative-motion1.png" class="img-fluid figure-img"></p>
+<p><img src="./images/relative-motion1.png" class="img-fluid figure-img"></p>
 <figcaption>Trường hợp người di chuyển dọc bè</figcaption>
 </figure>
 </div>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src=".\images/relative-motion2.png" class="img-fluid figure-img"></p>
+<p><img src="./images/relative-motion2.png" class="img-fluid figure-img"></p>
 <figcaption>Trường hợp người đi ngang bè</figcaption>
 </figure>
 </div>
@@ -920,7 +964,7 @@ b. Tính vận tốc tương đối của tàu so với bờ sông khi đó.</p>
 <div class="column" style="width:70%;">
 <p><strong>Bài 1</strong>. Một đứa trẻ ở cách bờ sông một khoảng 45m và đang bị nước cuốn về phía hạ lưu với vận tốc 1,0 m/s. Khi đứa trẻ trôi ngang qua một nhân viên cứu hộ người này lập tức nhảy xuống nước và bơi theo đường thẳng vuông góc với bờ sông với vận tốc 2,0 m/s so với mặt nước để tiếp cận đứa trẻ. Hỏi sau bao lâu nhân viên cứu hộ đến được vị trí đứa trẻ và khi đó họ bị trôi đi bao xa về phía hạ lưu.</p>
 </div><div class="column" style="width:30%;">
-<p><img src=".\images/exercise26_p24.png" class="img-fluid"></p>
+<p><img src="./images/exercise26_p24.png" class="img-fluid"></p>
 </div>
 </div>
 <div class="columns">
@@ -929,7 +973,7 @@ b. Tính vận tốc tương đối của tàu so với bờ sông khi đó.</p>
 a. Tính vận tốc tương đối của tàu so với bờ sông.<br>
 b. Hỏi tàu qua sông trong thời gian bao lâu và tàu bị trôi về phía hạ lưu một đoạn bao nhiêu so với bến dự định (tại A)?</p>
 </div><div class="column" style="width:30%;">
-<p><img src=".\images/exercise27_p24.png" class="img-fluid"></p>
+<p><img src="./images/exercise27_p24.png" class="img-fluid"></p>
 </div>
 </div>
 <div class="columns">
@@ -938,14 +982,14 @@ b. Hỏi tàu qua sông trong thời gian bao lâu và tàu bị trôi về phí
 a. Khinh khí cầu đang bay lên theo phương thẳng đứng với vận tốc 3 m/s.<br>
 b. Khi khí cầu đang hạ xuống theo phương thẳng đứng với vận tốc 3 m/s.</p>
 </div><div class="column" style="width:30%;">
-<p><img src=".\images/exercise28_p24.png" class="img-fluid"></p>
+<p><img src="./images/exercise28_p24.png" class="img-fluid"></p>
 </div>
 </div>
 <div class="columns">
 <div class="column" style="width:70%;">
 <p><strong>Bài 4</strong>. Hai ô tô cùng chạy đến một khúc cua như hình vẽ, vận tốc của xe 1 là 35km/h của xe 2 là 55km/h. Người ngồi trên xe 1 sẽ thấy xe 2 chạy theo hướng nào với vận tốc là bao nhiêu?</p>
 </div><div class="column" style="width:30%;">
-<p><img src=".\images/exercise29_p24.png" class="img-fluid"></p>
+<p><img src="./images/exercise29_p24.png" class="img-fluid"></p>
 </div>
 </div>
 <div class="columns">
@@ -954,7 +998,7 @@ b. Khi khí cầu đang hạ xuống theo phương thẳng đứng với vận t
 a. Xác định vận tốc của giọt mưa đối với xe ô tô.<br>
 b. Xác định vận tốc của giọt mưa đối với mặt đất.</p>
 </div><div class="column" style="width:20%;">
-<p><img src=".\images/exercise30_p25.png" class="img-fluid"></p>
+<p><img src="./images/exercise30_p25.png" class="img-fluid"></p>
 </div>
 </div>
 <div class="columns">
@@ -963,7 +1007,7 @@ b. Xác định vận tốc của giọt mưa đối với mặt đất.</p>
 a. Tính khoảng cách giữa khí cầu và vật khi vật lên tới vị trí cao nhất.<br>
 b. Sau bao lâu vật rơi trở lại gặp khí cầu.</p>
 </div><div class="column" style="width:20%;">
-<p><img src=".\images/exercise31_p25.png" class="img-fluid"></p>
+<p><img src="./images/exercise31_p25.png" class="img-fluid"></p>
 </div>
 </div>
 <!-- Sách tham khảo vật lý 10 trang 24 -->
@@ -1422,7 +1466,8 @@ Bài 4. Một vật chuyển động thẳng có đồ thị tọa độ-thời 
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1431,8 +1476,69 @@ Bài 4. Một vật chuyển động thẳng có đồ thị tọa độ-thời 
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1446,6 +1552,7 @@ Bài 4. Một vật chuyển động thẳng có đồ thị tọa độ-thời 
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1608,44 +1715,54 @@ Bài 4. Một vật chuyển động thẳng có đồ thị tọa độ-thời 
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1744,13 +1861,19 @@ Bài 4. Một vật chuyển động thẳng có đồ thị tọa độ-thời 
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./measure.html" class="pagination-link" aria-label="Đo lường và Sai số">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Đo lường và Sai số</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
+      <a href="./forces.html" class="pagination-link" aria-label="Động lực học chất điểm">
+        <span class="nav-page-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Động lực học chất điểm</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
   </div>
 </nav>
 </div> <!-- /content -->
